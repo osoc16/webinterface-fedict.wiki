@@ -21,8 +21,20 @@ Inside the root (main) folder eg. **C:\..\webinterface-fedict** do the following
 * npm install
 * composer install
 
-
-The only thing you need to change in code is the url in the ldf-client to the ldf-server. 
-https://www.npmjs.com/package/ldf-client
+For viewing the website on local machine go on your web-browser to: 
+[http://localhost/webinterface-fedict/dist/index.php](http://localhost/webinterface-fedict/dist/index.php)
 
 Important note: When trying to run on unix environment chmod -R 777 might be needed.
+
+## Hosting own ldf-server(optional)
+
+If you want to run your own ldf-server, you'll have to download it from [https://www.npmjs.com/package/ldf-server](https://www.npmjs.com/package/ldf-server)   
+
+And configure according to your needs.
+
+Don't forget to change the reference to your own ldf-server inside the code.   
+For example inside index.twig:     
+`var fragmentsClient = new ldf.FragmentsClient('http://185.14.185.158:5000/triplestore');`   
+Should become: `var fragmentsClient = new ldf.FragmentsClient('http://**yourldfservershomepage**');`
+
+
