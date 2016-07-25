@@ -13,7 +13,7 @@ inside a CMD/Terminal run: **npm install composer**
 * PHP 7.0 
 * For development: XAMPP (recommended) / WAMP (Windows only) or any other Apache variant.
 
-Install commands:
+## Install commands:
 * sudo apt-get install nodejs
 * npm install composer
 ## Getting started
