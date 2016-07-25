@@ -25,7 +25,7 @@ Inside the root folder eg. **C:\..\webinterface-fedict** use the following comma
 * npm install
 * composer install
 
-For viewing the website on local machine go on your web-browser to: 
+If you run the webinterface locally you can browse to: 
 [http://localhost/webinterface-fedict/dist/index.php](http://localhost/webinterface-fedict/dist/index.php)
 
 Important note: When trying to run on unix environment chmod -R 777 might be needed.
