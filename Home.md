@@ -21,7 +21,7 @@ inside a CMD/Terminal run: **npm install composer**
 After cloning this web application, you still have to configure and install dependencies.
 For using it locally it should be placed in C:\xampp\htdocs
 
-Inside the root (main) folder eg. **C:\..\webinterface-fedict** do the following:
+Inside the root folder eg. **C:\..\webinterface-fedict** use the following commands:
 * npm install
 * composer install
 
