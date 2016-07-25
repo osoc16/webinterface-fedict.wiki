@@ -39,6 +39,7 @@ You can install your own Node.js ldf-server with this command ``npm install -g l
 # Configure the data sources
 ``config.json`` is the configuration file for the datasource.
 This is the example of our own ``config.json``: 
+
   "datasources": {
       "triplestore":{
         "title": "TurtleDatasource",
