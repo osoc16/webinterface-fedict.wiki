@@ -30,7 +30,7 @@ If you run the webinterface locally you can browse to:
 
 Important note: When trying to run on unix environment chmod -R 777 might be needed.
 
-## Hosting own ldf-server(optional)
+## Hosting own ldf-server (optional)
 
 If you want to run your own ldf-server, you'll have to download it from [https://www.npmjs.com/package/ldf-server](https://www.npmjs.com/package/ldf-server)   
 
