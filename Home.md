@@ -9,7 +9,7 @@ It is possible to use other datasets when you configure your own ldf-server.
 The following software should be installed: 
 * [Node.js (NPM)](https://nodejs.org/en/)
 * [Composer](https://www.npmjs.com/package/composer) which can be installed after NPM has been installed (above one)
-Inside a CMD/Terminal run: **npm install composer**
+inside a CMD/Terminal run: **npm install composer**
 * PHP 7.0 recommended
 * For development: XAMPP (recommended) / WAMP (Windows only) or any other Apache variant.
 
