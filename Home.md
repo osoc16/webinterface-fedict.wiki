@@ -39,11 +39,14 @@ You can install your own Node.js ldf-server with this command ``npm install -g l
 # Configure the data sources
 
 ``Config.json`` is used to configure the data sources.
-
 This is an example of our configuration file.
 ![](https://s31.postimg.org/oh8clpfwb/screenshot_datasource.png)
 
-The important changes we've made in the example config.json are the type and settings of the datasource.  You can find more information on: https://www.npmjs.com/package/ldf-server.
+The important changes we've made in the example config.json are the type and settings of the datasource.  
+We have one concatenated DCAT file in turtle 
+More information on: https://www.npmjs.com/package/ldf-server.
+
+# Configure the ldf-client
 
 Don't forget to change the reference to our ldf-server to yours inside the index.twig.   
 `var fragmentsClient = new ldf.FragmentsClient('http://185.14.185.158:5000/triplestore');`   
