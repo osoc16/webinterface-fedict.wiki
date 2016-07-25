@@ -37,19 +37,8 @@ Important note: When trying to run on unix environment chmod -R 777 might be nee
 You can install your own Node.js ldf-server with this command ``npm install -g ldf-server``.
  
 # Configure the data sources
-``config.json`` is the configuration file for the datasource.
-This is the example of our own ``config.json``: 
-``datasources: {
-      triplestore:{
-        title: TurtleDatasource,
-                type: TurtleDatasource,
-                description: This is Fedict's turtle datasource,
-                settings: { file:all.ttl
 
-                        }
-   }
-  }
-``
+![](https://s31.postimg.org/oh8clpfwb/screenshot_datasource.png)
 
 For more information you can go to here: https://www.npmjs.com/package/ldf-server.
 
