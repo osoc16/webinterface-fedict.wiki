@@ -33,10 +33,10 @@ Important note: When trying to run on unix environment chmod -R 777 might be nee
 ## Hosting own ldf-server (optional)
 
 You can install your own Node.js ldf-server with this command ``npm install -g ldf-server``. 
-And configure according to your needs.
+You can configure your dataset in the config.json file.
+For more information you can go to here: https://www.npmjs.com/package/ldf-server.
 
-Don't forget to change the reference to your own ldf-server inside the code.   
-For example inside index.twig:     
+Don't forget to change the reference to our ldf-server to yours inside the index.twig.   
 `var fragmentsClient = new ldf.FragmentsClient('http://185.14.185.158:5000/triplestore');`   
 Should become: `var fragmentsClient = new ldf.FragmentsClient('http://**yourldfservershomepage**');`
 
