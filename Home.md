@@ -32,8 +32,7 @@ Important note: When trying to run on unix environment chmod -R 777 might be nee
 
 ## Hosting own ldf-server (optional)
 
-If you want to run your own ldf-server, you'll have to download it from [https://www.npmjs.com/package/ldf-server](https://www.npmjs.com/package/ldf-server)   
-
+You can install your own Node.js ldf-server with this command ``npm install -g ldf-server``. 
 And configure according to your needs.
 
 Don't forget to change the reference to your own ldf-server inside the code.   
