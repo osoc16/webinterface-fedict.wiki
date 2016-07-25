@@ -38,6 +38,8 @@ You can install your own Node.js ldf-server with this command ``npm install -g l
  
 # Configure the data sources
 
+``Config.json`` is used to configure the data sources.
+
 ![](https://s31.postimg.org/oh8clpfwb/screenshot_datasource.png)
 
 For more information you can go to here: https://www.npmjs.com/package/ldf-server.
