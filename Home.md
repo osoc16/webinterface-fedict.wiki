@@ -32,8 +32,26 @@ Important note: When trying to run on unix environment chmod -R 777 might be nee
 
 ## Hosting own ldf-server (optional)
 
-You can install your own Node.js ldf-server with this command ``npm install -g ldf-server``. 
-You can configure your dataset in the config.json file.
+# Install the server
+
+You can install your own Node.js ldf-server with this command ``npm install -g ldf-server``.
+ 
+# Configure the data sources
+``config.json`` is the configuration file for the datasource.
+This is the example of our own ``config.json``: 
+``
+  "datasources": {
+      "triplestore":{
+        "title": "TurtleDatasource",
+                "type": "TurtleDatasource",
+                "description": "This is Fedict's turtle datasource",
+                "settings": { "file":"all.ttl"
+
+                        }
+   }
+  }
+``
+
 For more information you can go to here: https://www.npmjs.com/package/ldf-server.
 
 Don't forget to change the reference to our ldf-server to yours inside the index.twig.   
