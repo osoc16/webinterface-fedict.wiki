@@ -14,8 +14,8 @@ inside a CMD/Terminal run: ``npm install composer`` .
 * For development: [XAMPP](https://www.apachefriends.org/index.html) / [WAMPP](http://www.wampserver.com/en/) or any other web development environment.
 
 ## Install commands
-* sudo apt-get install nodejs
-* npm install composer
+* ``sudo apt-get install nodejs``
+* ``npm install composer``
 
 
 After cloning this web application, you still have to configure and install dependencies.
