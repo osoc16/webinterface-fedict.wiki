@@ -38,12 +38,12 @@ You can install your own Node.js ldf-server with this command ``npm install -g l
  
 # Configure the data sources
 
-``Config.json`` is used to configure the data sources.
+**Config.json** is used to configure the data sources.
 This is an example of our configuration file.
 We have one concatenated DCAT file in turtle syntax.  
 ![](https://s31.postimg.org/oh8clpfwb/screenshot_datasource.png)
 
-The important changes we've made in the config.json are the type and settings of the datasource.  
+The important changes we've made in the **config.json** are the type and settings of the datasource.  
 
 More information on: https://www.npmjs.com/package/ldf-server.
 
