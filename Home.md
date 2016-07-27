@@ -28,7 +28,7 @@ Inside the root folder eg. **\webinterface-fedict** use the following commands:
 If you run the webinterface locally you can browse to: 
 [http://localhost/webinterface-fedict/dist/index.php](http://localhost/webinterface-fedict/dist/index.php)
 
-Important note: When trying to run on unix environment chmod -R 777 might be needed.
+Important note: When trying to run on unix environment ``chmod -R 777`` might be needed because the cache of the server couldn't be accessible.
 
 ## Hosting own ldf-server (optional)
 
